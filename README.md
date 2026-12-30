@@ -13,7 +13,8 @@
 
 📫 How to reach me
 <p>
-  <a href="mailto:ahmadnaeemk12@gmail.com"><img src="https://img.shields.io/badge/-Email-white?&style=for-the-badge&logo=gmail&logoColor=EA4335" height=25></a> <a href="https://www.instagram.com/ahm3dnaeem/"><img src="https://img.shields.io/badge/-Instagram-white?&style=for-the-badge&logo=instagram&logoColor=deepPink" height=25></a> <a href="https://www.linkedin.com/in/muhammad-ahmad-naeem-aa2614185">
+  <a href="mailto:ahmadnaeemk12@gmail.com"><img src="https://img.shields.io/badge/-Email-white?&style=for-the-badge&logo=gmail&logoColor=EA4335" height=25></a> <a href="https://www.instagram.com/ahm3dnaeem/"><img src="https://img.shields.io/badge/-Instagram-FF0069?&style=for-the-badge&logo=instagram&logoColor=deepPink" height=25></a> <a href="https://www.linkedin.com/in/muhammad-ahmad-naeem-aa2614185"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin" height=25>
+</a> <a href="https://ahmadnaeem.dev"><img src="https://img.shields.io/badge/website-8A2BE2" height=25>
 </a>
 </p
 
